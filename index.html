@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Murilo Zanco</title>
+  <!-- Link para a folha de estilos principal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       CABEÇALHO / NAVEGAÇÃO
+       Menu fixo no topo com links de ancora e
+       botão de alternar tema claro/escuro
+  ============================================= -->
+  <header class="header" id="topo">
+    <nav class="nav container">
+
+      <!-- Logotipo / nome abreviado -->
+      <a href="#sobre" class="nav__logo">Sobre mim<span class="accent">.</span></a>
+
+      <!-- Links de navegação principal -->
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#sobre"    class="nav__link">Sobre</a></li>
+        <li><a href="#formacao" class="nav__link">Formação</a></li>
+        <li><a href="#portfolio" class="nav__link">Portfólio</a></li>
+        <li><a href="#contato"  class="nav__link">Contato</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <!-- Botão de alternância de tema (claro / escuro) -->
+        <button class="btn-theme" id="btnTheme" aria-label="Alternar tema">
+          <span class="icon-sun">☀</span>
+          <span class="icon-moon">☽</span>
+        </button>
+
+        <!-- Botão hambúrguer para mobile -->
+        <button class="nav__hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- =============================================
+       SEÇÃO 1 – SOBRE MIM
+       Apresentação pessoal, hobbies e interesses
+  ============================================= -->
+  <main>
+    <section class="section section--hero" id="sobre">
+      <div class="container hero">
+
+        <!-- Bloco de texto principal -->
+        <div class="hero__text">
+          <p class="hero__eyebrow">Olá, eu sou o</p>
+          <h1 class="hero__name">Murilo Zanco Fria<span class="accent">.</span></h1>
+          <h2 class="hero__title">Desenvolvedor &amp; Estudante de TI</h2>
+          <p class="hero__bio">
+            Apaixonado por tecnologia e soluções criativas. Estou cursando
+            Análise e Desenvolvimento de Sistemas e construindo projetos
+            práticos para aprender cada detalhe do desenvolvimento web moderno.
+          </p>
+
+          <!-- Botão de ação rápida -->
+          <a href="#contato" class="btn btn--primary">Entre em contato</a>
+        </div>
+
+        <!-- Card de informações pessoais -->
+        <aside class="hero__card">
+          <h3 class="card__title">Informações</h3>
+          <ul class="info-list">
+            <li><span class="info-label">Nome</span><span>Murilo Zanco Fria</span></li>
+            <li><span class="info-label">Cidade</span><span>São José do Rio Preto, SP</span></li>
+            <li><span class="info-label">Área</span><span>Desenvolvimento</span></li>
+            <li><span class="info-label">Disponível</span><span class="badge">✓ Sim</span></li>
+          </ul>
+
+          <!-- Hobbies e interesses -->
+          <h3 class="card__title" style="margin-top:1.5rem">Hobbies</h3>
+          <div class="tags">
+            <span class="tag">🎮 Games</span>
+            <span class="tag">📚 Leitura</span>
+            <span class="tag">🎵 Música</span>
+            <span class="tag">🗿 Academia</span>
+            <span class="tag">☕ Café</span>
+            <span class="tag">🌐 Conhecer novas pessoas</span>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- =============================================
+         SEÇÃO 2 – FORMAÇÃO
+         Educação, cursos e idiomas
+    ============================================= -->
+    <section class="section" id="formacao">
+      <div class="container">
+
+        <h2 class="section__title">Formação<span class="accent">.</span></h2>
+        <p class="section__subtitle">Educação formal, cursos e idiomas</p>
+
+        <!-- Linha do tempo de educação -->
+        <div class="timeline">
+
+          <!-- Item 1 – Graduação atual -->
+          <article class="timeline__item">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__period">2024 – Atual</span>
+              <h3 class="timeline__title">Análise e Desenvolvimento de Sistemas</h3>
+              <p class="timeline__place">Uninter — São José do Rio Preto, SP</p>
+              <p class="timeline__desc">
+                Curso superior de tecnologia com foco em programação,
+                banco de dados, redes e desenvolvimento de software.
+              </p>
+            </div>
+          </article>
+
+          <!-- Item 2 – Ensino médio -->
+          <article class="timeline__item">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__period">2022 – 2024</span>
+              <h3 class="timeline__title">Ensino Médio</h3>
+              <p class="timeline__place">Escola Estadual — São José do Rio Preto, SP</p>
+              <p class="timeline__desc">Ensino médio completo.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Grade de cursos complementares -->
+        <h3 class="subsection__title">Cursos &amp; Certificações</h3>
+        <div class="courses-grid">
+           <div class="course-card">
+            <span class="course-icon">🗄️</span>
+            <h4>Hardware e Robótica</h4>
+            <p>MicroCamp — 264h</p>
+          </div>
+          <div class="course-card">
+            <span class="course-icon">💻</span>
+            <h4>HTML, CSS &amp; JS</h4>
+            <p>Curso em Vídeo — 40h</p>
+          </div>
+          <div class="course-card">
+            <span class="course-icon">🐍</span>
+            <h4>Python para Iniciantes</h4>
+            <p>DIO — 20h</p>
+          </div>
+          <div class="course-card">
+            <span class="course-icon">🔧</span>
+            <h4>Git &amp; GitHub</h4>
+            <p>Alura — 10h</p>
+          </div>
+        </div>
+
+        <!-- Idiomas -->
+        <h3 class="subsection__title">Idiomas</h3>
+        <div class="languages">
+          <div class="lang-item">
+            <div class="lang-info">
+              <span class="lang-name">Português</span>
+              <span class="lang-level">Nativo</span>
+            </div>
+            <!-- Barra de progresso de idioma -->
+            <div class="lang-bar" role="progressbar" aria-valuenow="100" aria-label="Português nativo">
+              <div class="lang-bar__fill" style="--pct: 100%"></div>
+            </div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-info">
+              <span class="lang-name">Inglês</span>
+              <span class="lang-level">Intermediário</span>
+            </div>
+            <div class="lang-bar" role="progressbar" aria-valuenow="60" aria-label="Inglês intermediário">
+              <div class="lang-bar__fill" style="--pct: 60%"></div>
+            </div>
+          </div>
+          <div class="lang-item">
+            <div class="lang-info">
+              <span class="lang-name">Espanhol</span>
+              <span class="lang-level">Básico</span>
+            </div>
+            <div class="lang-bar" role="progressbar" aria-valuenow="25" aria-label="Espanhol básico">
+              <div class="lang-bar__fill" style="--pct: 25%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =============================================
+         SEÇÃO 3 – PORTFÓLIO
+         Projetos desenvolvidos com links
+    ============================================= -->
+    <section class="section section--alt" id="portfolio">
+      <div class="container">
+
+        <h2 class="section__title">Portfólio<span class="accent">.</span></h2>
+        <p class="section__subtitle">Projetos desenvolvidos e trabalhos realizados</p>
+
+        <!-- Filtros de categoria de projetos -->
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="banco">Banco de Dados</button>
+        </div>
+
+        <!-- Grade de cards de projetos -->
+        <div class="projects-grid" id="projectsGrid">
+
+          <!-- Projeto 1 -->
+          <article class="project-card" data-category="web">
+            <div class="project-card__header">
+              <span class="project-icon">🌐</span>
+              <div class="project-links">
+                <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Ver código no GitHub">
+                  &lt;/&gt;
+                </a>
+                <a href="#" class="project-link" target="_blank" rel="noopener" aria-label="Ver projeto ao vivo">
+                  ↗
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Portfólio Pessoal</h3>
+            <p class="project-card__desc">
+              Site de portfólio pessoal desenvolvido com HTML5, CSS3 e JavaScript
+              puro. Design responsivo com modo escuro.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag--sm">HTML</span>
+              <span class="tag tag--sm">CSS</span>
+              <span class="tag tag--sm">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="project-card" data-category="python">
+            <div class="project-card__header">
+              <span class="project-icon">🐍</span>
+              <div class="project-links">
+                <a href="https://github.com/murilozancodev-sys" class="project-link" target="_blank" rel="noopener" aria-label="Ver código no GitHub">
+                  &lt;/&gt;
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Calculadora Python</h3>
+            <p class="project-card__desc">
+              Calculadora de terminal desenvolvida em Python com operações
+              básicas e histórico de cálculos.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag--sm">Python</span>
+              <span class="tag tag--sm">Terminal</span>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project-card" data-category="banco">
+            <div class="project-card__header">
+              <span class="project-icon">🗄️</span>
+              <div class="project-links">
+                <a href="https://github.com/murilozancodev-sys" class="project-link" target="_blank" rel="noopener" aria-label="Ver código no GitHub">
+                  &lt;/&gt;
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Sistema de Cadastro</h3>
+            <p class="project-card__desc">
+              Formulário web com armazenamento em banco de dados MySQL e
+              painel administrativo básico.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag--sm">HTML</span>
+              <span class="tag tag--sm">PHP</span>
+              <span class="tag tag--sm">MySQL</span>
+            </div>
+          </article>
+
+          <!-- Projeto 4 -->
+          <article class="project-card" data-category="web">
+            <div class="project-card__header">
+              <span class="project-icon">🎨</span>
+              <div class="project-links">
+                <a href="https://github.com/murilozancodev-sys" class="project-link" target="_blank" rel="noopener" aria-label="Ver código no GitHub">
+                  &lt;/&gt;
+                </a>
+                <a href="https://github.com/murilozancodev-sys" class="project-link" target="_blank" rel="noopener" aria-label="Ver projeto ao vivo">
+                  ↗
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Landing Page</h3>
+            <p class="project-card__desc">
+              Página de apresentação responsiva para produto fictício, com
+              animações CSS e layout moderno.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag--sm">HTML</span>
+              <span class="tag tag--sm">CSS</span>
+            </div>
+          </article>
+
+          <!-- Projeto 5 -->
+          <article class="project-card" data-category="python">
+            <div class="project-card__header">
+              <span class="project-icon">📊</span>
+              <div class="project-links">
+                <a href="https://github.com/murilozancodev-sys" class="project-link" target="_blank" rel="noopener" aria-label="Ver código no GitHub">
+                  &lt;/&gt;
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Análise de Dados</h3>
+            <p class="project-card__desc">
+              Script Python para leitura e análise de arquivos CSV com
+              relatórios exportados em texto.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag--sm">Python</span>
+              <span class="tag tag--sm">CSV</span>
+            </div>
+          </article>
+
+          <!-- Projeto 6 -->
+          <article class="project-card" data-category="web">
+            <div class="project-card__header">
+              <span class="project-icon">📝</span>
+              <div class="project-links">
+                <a href="https://github.com/murilozancodev-sys" class="project-link" target="_blank" rel="noopener" aria-label="Ver código no GitHub">
+                  &lt;/&gt;
+                </a>
+                <a href="https://github.com/murilozancodev-sys" class="project-link" target="_blank" rel="noopener" aria-label="Ver projeto ao vivo">
+                  ↗
+                </a>
+              </div>
+            </div>
+            <h3 class="project-card__title">To-Do List</h3>
+            <p class="project-card__desc">
+              Gerenciador de tarefas com JavaScript puro, persistência no
+              LocalStorage e filtros de status.
+            </p>
+            <div class="project-tags">
+              <span class="tag tag--sm">HTML</span>
+              <span class="tag tag--sm">CSS</span>
+              <span class="tag tag--sm">JavaScript</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         SEÇÃO 4 – CONTATO
+         Formulário com validação JavaScript
+    ============================================= -->
+    <section class="section" id="contato">
+      <div class="container">
+
+        <h2 class="section__title">Contato<span class="accent">.</span></h2>
+        <p class="section__subtitle">Vamos conversar? Preencha o formulário abaixo.</p>
+
+        <div class="contact-wrapper">
+
+          <!-- Informações de contato lateral -->
+          <aside class="contact-info">
+            <div class="contact-item">
+              <span class="contact-icon">✉</span>
+              <div>
+                <strong>E-mail</strong>
+                <p>murilozanco.dev@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">💼</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <p>https://www.linkedin.com/in/murilo-zanco-5b1957371</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🐙</span>
+              <div>
+                <strong>GitHub</strong>
+                <p>https://github.com/murilozancodev-sys</p>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Formulário de contato com validação JS -->
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <!-- Campo Nome -->
+            <div class="form-group">
+              <label for="nome" class="form-label">Nome <span class="required">*</span></label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                class="form-input"
+                placeholder="Seu nome completo"
+                autocomplete="name"
+              />
+              <!-- Mensagem de erro exibida pelo JS -->
+              <span class="form-error" id="erroNome"></span>
+            </div>
+
+            <!-- Campo E-mail -->
+            <div class="form-group">
+              <label for="email" class="form-label">E-mail <span class="required">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="usuario@dominio.com"
+                autocomplete="email"
+              />
+              <span class="form-error" id="erroEmail"></span>
+            </div>
+
+            <!-- Campo Mensagem -->
+            <div class="form-group">
+              <label for="mensagem" class="form-label">Mensagem <span class="required">*</span></label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                class="form-input form-textarea"
+                placeholder="Escreva sua mensagem aqui..."
+                rows="5"
+              ></textarea>
+              <span class="form-error" id="erroMensagem"></span>
+            </div>
+
+            <!-- Botão de envio -->
+            <button type="submit" class="btn btn--primary btn--full" id="btnEnviar">
+              Enviar mensagem
+            </button>
+
+            <!-- Mensagem de sucesso (oculta por padrão, revelada pelo JS) -->
+            <div class="form-success" id="formSuccess" aria-live="polite">
+              ✓ Mensagem enviada com sucesso! Entrarei em contato em breve.
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- =============================================
+       RODAPÉ
+  ============================================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 By Murilo Zanco. Feito com HTML, CSS e JavaScript.</p>
+      <a href="#topo" class="footer__back">↑ Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <!-- Link para o arquivo JavaScript principal -->
+  <script src="script.js"></script>
+</body>
+</html>
